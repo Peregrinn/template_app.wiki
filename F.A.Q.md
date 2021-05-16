@@ -1,4 +1,3 @@
-# FAQ 
 ## Can I use this for my project?
 **Yes, you may use this as a template to start your own project.**
 
